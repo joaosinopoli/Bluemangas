@@ -1,0 +1,33 @@
+/* src/app/globals.css */
+@import "tailwindcss";
+
+/* Definimos variáveis de cor mais ricas no tema do Tailwind 4 */
+@theme {
+  --color-brand-bg: #05070a;
+  --color-brand-card: #0e1117;
+  --color-brand-input: #161b22;
+  --color-brand-primary: #3b82f6; /* Azul vibrante */
+  --color-brand-border: #21262d;
+}
+
+/* Regras CSS globais para inputs e scrollbar para parecer profissional */
+@layer base {
+  input, textarea, select {
+    @apply focus:ring-2 focus:ring-brand-primary focus:border-brand-primary outline-none transition;
+  }
+  
+  /* Scrollbar fina e escura */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-brand-bg);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #30363d;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #484f58;
+  }
+}
