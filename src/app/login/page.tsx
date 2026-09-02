@@ -48,12 +48,12 @@ export default function LoginPage() {
         <div className="rounded-3xl bg-[#0e1117] border border-[#21262d] p-8 md:p-10 shadow-2xl">
           <div className="mb-8 text-center">
             <h1 className="text-3xl font-black tracking-tighter text-white">
-              ASMO<span className="text-brand-primary">TOON</span>
+              BLUE<span className="text-brand-primary">MANGAS</span>
             </h1>
             <p className="text-sm text-zinc-400 mt-2">Acesse seu catálogo e continue de onde parou.</p>
           </div>
           
-          {error && (
+          {error && ( 
             <div className="mb-6 rounded-xl bg-red-950/50 border border-red-900/50 p-4 text-sm font-medium text-red-400 text-center">
               {error}
             </div>
